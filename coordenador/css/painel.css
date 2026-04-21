@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+/* ===== Layout =====*/
+.menu {
+    width: 220px;
+    height: 100vh;
+    background: #42a3dc;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 20px;
+}
+
+.menu button {
+    width: 100%;
+    padding: 12px;
+    background: none;
+    color: #fff;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.menu button:hover {
+    background: #055387;
+    
+}
+
+#conteudo {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* ===== Formulários ===== */
+form {
+    background: #fff;
+    padding: 15px;
+    border-radius: 6px;
+    width: 900px;
+    margin-bottom: 20px;
+}
+
+form input,
+form select,
+form button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+}
+
+form button {
+    background: #1badf6;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #1badf6;
+}
+
+/* ===== Tabelas ===== */
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    padding: 5px;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background: #ecf0f1;
+}
+

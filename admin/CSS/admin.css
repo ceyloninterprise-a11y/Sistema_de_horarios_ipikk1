@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    
+}
+
+
+
+.main-content {
+    display: flex;
+    height: 100vh;
+}
+
+
+.sidebar {
+    height: 900px;
+    width: 250px;
+    background: #25a5f4;
+    color: #0f0101;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    background: #f2f3f4;
+    border-radius: 5px;
+    color: #25a5f4;
+}
+
+.conteudo {
+    flex: 1;
+    padding: 20px;
+}
